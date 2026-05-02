@@ -3,7 +3,7 @@ import 'doctor_colors.dart';
 import 'dashboard_screen.dart';
 import 'patient_screen.dart';
 import 'appointment_screen.dart';
-import 'requests profile_screen.dart';
+import 'requests_profile_screen.dart';
 import 'profile_screen.dart';
 
 class DoctorHome extends StatefulWidget {
